@@ -32,7 +32,7 @@ FILA_APROVACAO   = DOCS_DIR / "fila_aprovacao.json"
 HISTORICO_FILE   = DOCS_DIR / "historico.json"
 
 GROQ_API_KEY  = os.getenv("GROQ_API_KEY", "")
-SENHA_ADMIN   = os.getenv("ADMIN_SENHA", "digifarma")
+SENHA_ADMIN   = os.getenv("ADMIN_SENHA", "")
 
 # WhatsApp Callmebot
 WA_PHONE      = os.getenv("WA_PHONE", "")       # ex: 5531999999999
